@@ -1,4 +1,4 @@
-package Module_2_Design_Patterns.Class_6_Adapter_Facade.Facade;
+package Module_2_Design_Patterns.Class_8_Strategy_Observer.Observer.ExampleFromFacade;
 
 public class LoyaltyService implements PlaceOrderSubscriber {
     public void updateLoyalty(String userId) {

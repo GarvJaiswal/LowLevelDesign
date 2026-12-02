@@ -1,6 +1,5 @@
 package Module_2_Design_Patterns.Class_6_Adapter_Facade.Facade;
 
-
 /**
  * Facade, before and after:
  *  1. Without a facade, every client repeats the steps -- and a new step has to be added everywhere

@@ -1,4 +1,4 @@
-package Module_2_Design_Patterns.Class_6_Adapter_Facade.Facade;
+package Module_2_Design_Patterns.Class_8_Strategy_Observer.Observer.ExampleFromFacade;
 
 
 /** Observer: a service that wants to know whenever an order is placed. */
