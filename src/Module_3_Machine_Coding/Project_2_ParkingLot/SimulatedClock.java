@@ -1,0 +1,32 @@
+package Module_3_Machine_Coding.Project_2_ParkingLot;
+
+
+import java.time.*;
+
+/** A clock the demos can move forward, so a 3-hour stay takes no time to run. Services read time from a Clock. */
+public class SimulatedClock extends Clock {
+    private Instant now;
+
+    public SimulatedClock(LocalDateTime start) {
+        this.now = start.toInstant(ZoneOffset.UTC);
+    }
+
+    public void advance(Duration duration) {
+        now = now.plus(duration);
+    }
+
+    @Override
+    public ZoneId getZone() {
+        return ZoneOffset.UTC;
+    }
+
+    @Override
+    public Clock withZone(ZoneId zone) {
+        throw new UnsupportedOperationException("the simulated clock always runs in UTC");
+    }
+
+    @Override
+    public Instant instant() {
+        return now;
+    }
+}
